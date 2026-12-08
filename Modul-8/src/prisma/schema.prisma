@@ -1,0 +1,13 @@
+generator client {
+    provider = "prisma-client"
+    outout = "../src/generated/prisma"
+}
+
+datasource db {
+    provider = "mysql"
+    url = env("DATABASE.URL)
+}
+
+model user {
+    
+}
